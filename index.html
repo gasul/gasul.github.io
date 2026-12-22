@@ -1,0 +1,413 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#230507">
+  <meta name="description" content="Магомед Гасулбегов, видеограф и монтажёр. Кино, съёмка для брендов, фотография и графический дизайн.">
+  <title>gasul. — Магомед Гасулбегов</title>
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="preload" href="media/headline.woff" as="font" type="font/woff" crossorigin>
+  <link rel="preload" href="media/italic.woff" as="font" type="font/woff" crossorigin>
+  <link rel="preload" href="media/magomed.webp" as="image">
+  <link rel="stylesheet" href="style.css?v=5">
+  <script defer src="app.js?v=5"></script>
+</head>
+<body>
+<a href="#film" class="skip" data-en="Skip to films">К фильмам</a>
+<header class="mast">
+  <a class="brand" href="#top" aria-label="gasul">gasul<span>.</span></a>
+  <nav id="chapters" aria-label="Разделы" data-label="Chapters">
+    <a href="#film" data-en="Cinema">Кино</a>
+    <a href="#video" data-en="Video">Видео</a>
+    <a href="#photos" data-en="Photography">Фото</a>
+    <a href="#design" data-en="Design">Дизайн</a>
+    <a href="#cv" data-en="About me">Обо мне</a>
+    <a href="#contact" data-en="Contact">Контакты</a>
+  </nav>
+  <div class="prefs">
+    <div class="langs"><button lang="ru" data-lang="ru" aria-pressed="true">RU</button><span> / </span><button lang="en" data-lang="en" aria-pressed="false">EN</button></div>
+    <button id="motion" type="button" aria-label="Остановить анимацию"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="stop" d="M7 5h3v14H7zM14 5h3v14h-3z"/><path class="play" d="M7 4L20 12 7 20z"/></svg></button>
+    <button id="menu" type="button" aria-controls="chapters" aria-expanded="false" aria-label="Меню" data-label="Menu"><i></i><i></i></button>
+  </div>
+</header>
+<main id="top">
+  <div class="opening">
+    <div class="stage">
+      <section id="portrait" class="hero" aria-label="Заставка" data-label="Opening">
+        <div class="darkroom" aria-hidden="true"><div class="spill"></div><div class="glow"></div><div class="scratch"></div></div>
+        <h1 class="opening-type">
+         <span class="wide-title">
+          <span class="prologue"><span data-en="A man">Человек</span> <span data-en="with a camera">с камерой</span></span>
+          <span class="second-line"><span data-en="and a desire to see">и желанием</span> <em><span data-en="the world.">увидеть мир.</span>
+           <svg aria-hidden="true" viewBox="0 0 405 39" preserveAspectRatio="none"><path pathLength="1" d="M5 30C86 6 292 0 378 9C300 8 118 18 60 34C171 20 323 16 398 22"/></svg>
+          </em></span>
+         </span>
+         <span class="question"><span data-en="Who">Кто</span> <em><span data-en="am I?">я?</span>
+          <svg aria-hidden="true" viewBox="0 0 460 288" preserveAspectRatio="none"><path pathLength="1" d="M352 31C232 -5 5 66 13 174C21 285 261 301 388 204C506 114 403 14 255 20C97 24 1 124 30 196C55 260 195 280 302 238"/></svg>
+        </em></span>
+        </h1>
+        <div class="hero-face"><img width="1076" height="816" fetchpriority="high" src="media/magomed.webp" alt="Магомед в кепке. Полоса света на глазах." data-alt="Magomed in a cap, with a streak of light across his eyes."></div>
+        <div class="print-strip">
+          <a href="#photos" class="strip" aria-label="Перейти к фотографиям" data-label="Go to photographs">
+            <div class="neg"><img src="media/khasavyurt-03-s.webp" alt=""></div>
+            <div class="neg"><img src="media/phi-phi-02-s.webp" alt=""></div>
+            <div class="neg"><img src="media/khasavyurt-01-s.webp" alt=""></div>
+            <div class="neg"><img src="media/thailand-02-s.webp" alt=""></div>
+          </a>
+        </div>
+        <p class="quote"><span data-en="A man with a camera">Человек с камерой</span> <span data-en="and a desire to see">и желанием</span> <em data-en="the world.">увидеть мир.</em>
+          <svg aria-hidden="true" viewBox="0 0 300 35"><path pathLength="1" d="M2 25Q98 -2 263 7Q139 11 67 31Q199 11 297 17"/></svg>
+        </p>
+        <div class="opening-credits">
+          <div class="hero-actions">
+           <a class="start" href="#film"><span class="reel" aria-hidden="true"></span><span data-en="Watch films">К фильмам</span></a>
+           <a id="short-cv" class="under" href="Magomed-Gasulbegov-RU.pdf" download data-en="Download CV">Скачать CV</a>
+          </div>
+          <div class="byline">
+            <a href="#cv" data-en="Magomed Gasulbegov">Магомед Гасулбегов</a>
+            <span class="role" data-en="Videographer &amp; Video Editor">Видеограф и монтажёр</span>
+            <span class="move" data-en="Open to relocation">Готов к переезду</span>
+          </div>
+        </div>
+      </section>
+      <section id="film" aria-labelledby="movie" data-work="0">
+        <div class="cinema">
+          <div class="film-title">
+            <span class="mark"><i></i><span id="category">Авторский мини-фильм · 2:28</span></span>
+            <h2 id="movie">Закат</h2>
+            <span class="visually-hidden" id="film-status" role="status" aria-atomic="true"></span>
+          </div>
+          <div class="screen-group">
+            <div class="projector">
+              <div id="frame">
+                <img id="film-img" width="1920" height="1080" src="media/poster.webp" alt="Афиша «Заката»" draggable="false">
+              </div>
+              <div id="player" hidden></div>
+              <a class="watch" id="externalFilm" href="https://youtu.be/J4GQxAyC2L8" target="_blank" rel="noopener" hidden><span data-en="Watch on YouTube">Смотреть на YouTube</span></a>
+              <button type="button" class="whole-poster" id="playFilm" hidden><span class="watch"><span id="action-label">Смотреть фильм</span></span></button>
+            </div>
+            <div class="takes" role="group" aria-label="Выбрать видео" data-label="Choose a video">
+              <button type="button" aria-pressed="true" aria-label="Закат"><img src="media/poster.webp" draggable="false" alt=""></button>
+              <button type="button" aria-pressed="false" aria-label="За дверью"><img src="media/films/door.webp" draggable="false" alt=""></button>
+              <button type="button" aria-pressed="false" aria-label="Азия"><img src="media/films/asia.webp" draggable="false" alt=""></button>
+              <button type="button" aria-pressed="false" aria-label="Комната как из Pinterest"><img src="media/films/room.webp" draggable="false" alt=""></button>
+              <button type="button" aria-pressed="false" aria-label="Как найти в себе любовь?"><img src="media/films/love.webp" draggable="false" alt=""></button>
+            </div>
+          </div>
+          <div class="cast">
+            <p class="solo"><span id="first-line">В кадре я.</span><br><em id="second-line">За камерой тоже.</em></p>
+            <p id="work-description">Написал сценарий, поставил, снял и смонтировал фильм. Главную роль сыграл сам.</p>
+            <p class="play-note" role="status" hidden data-en="The player couldn’t start.">Плеер не запустился.</p>
+            <a id="youtube" href="https://youtu.be/J4GQxAyC2L8" target="_blank" rel="noopener" class="under">Открыть на YouTube</a>
+            <button type="button" id="retry" hidden data-en="Try again">Повторить</button>
+          </div>
+        </div>
+      </section>
+      <div class="shutter" aria-hidden="true"><div></div><div></div></div>
+    </div>
+  </div>
+  <section id="video" aria-labelledby="video-title" class="scene">
+    <div class="footage">
+      <picture><source media="(max-width:640px)" srcset="media/podcast-01-s.webp"><img src="media/podcast-01.webp" width="1500" height="2000" alt="Камера в руке у окна машины" data-alt="A camera in hand by a car window"></picture>
+      <picture class="studio"><source media="(max-width:640px)" srcset="media/podcast-02-s.webp"><img src="media/podcast-02.webp" width="1500" height="2000" alt="Гость подкаста на студийном мониторе" data-alt="A podcast guest on the studio monitor" loading="lazy"></picture>
+      <div class="finder" aria-hidden="true"><i></i><i></i><i></i><i></i><b></b></div>
+      <div class="rec" aria-hidden="true"><i></i> REC <span id="counter">00:00:00:00</span></div>
+    </div>
+    <div class="kit">
+      <h2 id="video-title" data-en="Video">Видео</h2>
+      <p class="saying" data-en="I catch a moment on camera. In the edit, I decide how long it lasts.">На съёмке я ловлю момент. На монтаже решаю, сколько он продлится.</p>
+      <div class="mode-switch" role="group" aria-label="Виды съёмки" data-label="Video work">
+        <button type="button" aria-controls="reels" aria-pressed="true" data-mode="reels">Reels</button>
+        <button type="button" aria-controls="podcasts" aria-pressed="false" data-mode="podcasts" data-en="Podcasts">Подкасты</button>
+      </div>
+      <div class="work-copy" aria-live="polite">
+        <p id="reels" data-en="I make short videos for brands and creators. I develop the idea, direct people on set and handle the edit, colour and sound.">Снимаю ролики для компаний и блогеров. Придумываю сюжет, помогаю людям освоиться перед камерой. Сам монтирую, работаю с цветом и звуком.</p>
+        <p id="podcasts" hidden data-en="I set up the lighting, sync three cameras and three microphones, then cut the conversation into a full episode and short clips.">Ставлю свет, синхронизирую три камеры и три микрофона. Из одного разговора собираю полный выпуск и короткие ролики.</p>
+      </div>
+      <dl>
+        <div><dt data-en="Camera">Камера</dt><dd>Sony α6400</dd></div>
+        <div><dt data-en="Lens">Объектив</dt><dd data-en="Viltrox 35 mm f/1.7">Viltrox 35 мм f/1.7</dd></div>
+        <div><dt data-en="Sound">Звук</dt><dd>Hollyland LARK M2</dd></div>
+        <div><dt data-en="Editing">Монтаж</dt><dd>DaVinci Resolve Studio</dd></div>
+      </dl>
+    </div>
+    <div class="ruler" aria-hidden="true"><div></div></div>
+  </section>
+  <section id="photos" aria-labelledby="photos-title" class="scene">
+    <div class="gallery-head">
+      <h2 id="photos-title"><span data-en="Photography">Фотография</span>
+       <svg viewBox="0 0 310 18" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M2 14Q96 1 257 4Q283 4 307 8Q175 4 65 16"/></svg>
+      </h2>
+      <div class="photo-tools">
+        <button type="button" id="roll-pause" aria-label="Остановить плёнку" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="stop" d="M6 4h4v16H6zM14 4h4v16h-4z"/><path class="play" d="M6 3l14 9-14 9z"/></svg></button>
+      </div>
+    </div>
+    <div class="belts" id="gallery">
+      <div class="track" data-belt="0"><div class="rail"><div class="frames">
+          <button type="button" data-photo="0" style="--aspect:1.7795" tabindex="0" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="920" height="517" src="media/roll/01-s.webp" alt="Закат над крылом" data-alt="Sunset over the wing"></button>
+          <button type="button" data-photo="1" style="--aspect:1.9500" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="920" height="394" src="media/roll/02-s.webp" alt="Девушки в белом" data-alt="Dancers in white"></button>
+          <button type="button" data-photo="2" style="--aspect:1.7795" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="920" height="517" src="media/roll/03-s.webp" alt="Два места у окна" data-alt="Two seats by the window"></button>
+          <button type="button" data-photo="3" style="--aspect:0.7989" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="425" height="532" src="media/roll/04-s.webp" alt="Под красными фонарями" data-alt="Under the red lanterns"></button>
+          <button type="button" data-photo="4" style="--aspect:1.2500" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="665" height="532" src="media/roll/05-s.webp" alt="Вечер в проводах" data-alt="Evening caught in the wires"></button>
+          <button type="button" data-photo="5" style="--aspect:1.7795" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="920" height="517" src="media/roll/06-s.webp" alt="Мотоцикл на поляне" data-alt="A motorbike in a clearing"></button>
+          <button type="button" data-photo="6" style="--aspect:0.8722" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="464" height="532" src="media/roll/07-s.webp" alt="Ладонь от солнца" data-alt="A hand against the sun"></button>
+          <button type="button" data-photo="7" style="--aspect:1.3947" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="742" height="532" src="media/roll/08-s.webp" alt="У дверей ресторана" data-alt="Outside the restaurant"></button>
+          <button type="button" data-photo="8" style="--aspect:0.8008" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="426" height="532" src="media/roll/09-s.webp" alt="Слон в тени" data-alt="Elephant in the shade"></button>
+          <button type="button" data-photo="9" style="--aspect:0.7387" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="393" height="532" src="media/roll/10-s.webp" alt="Башня в сумерках" data-alt="Tower at dusk"></button>
+          <button type="button" data-photo="10" style="--aspect:0.8000" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="376" height="470" src="media/roll/166-s.webp" alt="Скутер в переулке" data-alt="Scooter in the alley"></button>
+          <button type="button" data-photo="11" style="--aspect:1.6274" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="760" height="467" src="media/roll/110-s.webp" alt="Мимо лавки на велосипеде" data-alt="Cycling past a shop"></button>
+          <button type="button" data-photo="12" style="--aspect:1.3085" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="615" height="470" src="media/roll/51-s.webp" alt="Красные ленты" data-alt="Red ribbons"></button>
+          <button type="button" data-photo="13" style="--aspect:1.7273" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="760" height="440" src="media/roll/45-s.webp" alt="Катера в бухте" data-alt="Boats in the bay"></button>
+          <button type="button" data-photo="14" style="--aspect:0.7234" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="340" height="470" src="media/roll/124-s.webp" alt="У тихой воды" data-alt="Still waters"></button>
+          <button type="button" data-photo="15" style="--aspect:0.8000" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="376" height="470" src="media/roll/66-s.webp" alt="Угощение" data-alt="A snack"></button>
+          <button type="button" data-photo="16" style="--aspect:1.7799" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="760" height="427" src="media/roll/33-s.webp" alt="Мимо красного автобуса" data-alt="Passing a red bus"></button>
+          <button type="button" data-photo="17" style="--aspect:0.9000" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="423" height="470" src="media/roll/86-s.webp" alt="Рядом у витрины" data-alt="Side by side at a counter"></button>
+          <button type="button" data-photo="18" style="--aspect:1.4468" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="680" height="470" src="media/roll/163-s.webp" alt="Ряд мотоциклов" data-alt="A row of motorbikes"></button>
+          <button type="button" data-photo="19" style="--aspect:0.7128" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="335" height="470" src="media/roll/107-s.webp" alt="Ворота вдалеке" data-alt="A gate in the distance"></button>
+          <button type="button" data-photo="20" style="--aspect:1.5000" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="705" height="470" src="media/roll/48-s.webp" alt="У магазина" data-alt="Outside a corner store"></button>
+          <button type="button" data-photo="21" style="--aspect:0.8000" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="376" height="470" src="media/roll/127-s.webp" alt="Над мостом" data-alt="Over the bridge"></button>
+          <button type="button" data-photo="22" style="--aspect:1.3660" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="642" height="470" src="media/roll/70-s.webp" alt="Под навесом" data-alt="Under the canopy"></button>
+          <button type="button" data-photo="23" style="--aspect:0.8000" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="376" height="470" src="media/roll/37-s.webp" alt="Портрет на ступенях" data-alt="Portrait on the steps"></button>
+          <button type="button" data-photo="24" style="--aspect:0.7787" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="366" height="470" src="media/roll/90-s.webp" alt="Зелёный свет" data-alt="Green light"></button>
+          <button type="button" data-photo="25" style="--aspect:1.5319" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="720" height="470" src="media/roll/84-s.webp" alt="Просвет между деревьями" data-alt="Between the trees"></button>
+          <button type="button" data-photo="26" style="--aspect:0.8000" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="376" height="470" src="media/roll/78-s.webp" alt="Среди папоротников" data-alt="Among the ferns"></button>
+          <button type="button" data-photo="27" style="--aspect:1.9500" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="760" height="367" src="media/roll/46-s.webp" alt="На углу квартала" data-alt="At the street corner"></button>
+          <button type="button" data-photo="28" style="--aspect:1.7925" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="760" height="424" src="media/roll/125-s.webp" alt="Фасад в тёплом свете" data-alt="A facade in warm light"></button>
+          <button type="button" data-photo="29" style="--aspect:0.8000" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="376" height="470" src="media/roll/67-s.webp" alt="В кронах" data-alt="In the canopy"></button>
+          <button type="button" data-photo="30" style="--aspect:1.7799" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="760" height="427" src="media/roll/34-s.webp" alt="Свет на обочине" data-alt="Sunlight by the road"></button>
+          <button type="button" data-photo="31" style="--aspect:0.9021" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="424" height="470" src="media/roll/87-s.webp" alt="Красный фонарь" data-alt="Red lantern"></button>
+          <button type="button" data-photo="32" style="--aspect:0.8000" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="376" height="470" src="media/roll/164-s.webp" alt="Полоса света на странице" data-alt="A strip of light on a page"></button>
+          <button type="button" data-photo="33" style="--aspect:0.8000" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="376" height="470" src="media/roll/108-s.webp" alt="Тихий двор" data-alt="A quiet courtyard"></button>
+          <button type="button" data-photo="34" style="--aspect:1.1957" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="562" height="470" src="media/roll/49-s.webp" alt="Набережная сквозь листву" data-alt="Waterfront through the palms"></button>
+          <button type="button" data-photo="35" style="--aspect:1.7799" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="760" height="427" src="media/roll/43-s.webp" alt="Дерево за оградой" data-alt="A tree behind the fence"></button>
+          <button type="button" data-photo="36" style="--aspect:1.5319" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="720" height="470" src="media/roll/38-s.webp" alt="На лестнице храма" data-alt="On the temple steps"></button>
+          <button type="button" data-photo="37" style="--aspect:1.9500" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="760" height="325" src="media/roll/31-s.webp" alt="Катер у берега" data-alt="Speedboat by the shore"></button>
+          <button type="button" data-photo="38" style="--aspect:1.5000" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="705" height="470" src="media/roll/85-s.webp" alt="За окном машины" data-alt="Through a car window"></button>
+          <button type="button" data-photo="39" style="--aspect:0.8000" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="376" height="470" src="media/roll/161-s.webp" alt="На скутере в городе" data-alt="Riding through the city"></button>
+          <button type="button" data-photo="40" style="--aspect:1.6667" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="760" height="456" src="media/roll/154-s.webp" alt="Вечерняя дорога" data-alt="Road at dusk"></button>
+          <button type="button" data-photo="41" style="--aspect:0.9957" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="468" height="470" src="media/roll/99-s.webp" alt="Мимо лавок" data-alt="Past the shops"></button>
+          <button type="button" data-photo="42" style="--aspect:1.7799" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="760" height="427" src="media/roll/68-s.webp" alt="Купание" data-alt="Bath time"></button>
+          <button type="button" data-photo="43" style="--aspect:1.2511" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="588" height="470" src="media/roll/145-s.webp" alt="В такт" data-alt="In rhythm"></button>
+          <button type="button" data-photo="44" style="--aspect:0.8000" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="376" height="470" src="media/roll/62-s.webp" alt="Макака крупным планом" data-alt="Macaque, close up"></button>
+          <button type="button" data-photo="45" style="--aspect:0.8000" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="376" height="470" src="media/roll/56-s.webp" alt="Ночная поездка" data-alt="Night ride"></button>
+          <button type="button" data-photo="46" style="--aspect:0.8000" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="376" height="470" src="media/roll/134-s.webp" alt="Перед выходом" data-alt="Waiting to go on"></button>
+          <button type="button" data-photo="47" style="--aspect:1.7002" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="760" height="447" src="media/roll/102-s.webp" alt="Напротив витрины" data-alt="Facing the window"></button>
+          <button type="button" data-photo="48" style="--aspect:0.8000" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="376" height="470" src="media/roll/44-s.webp" alt="По ступеням наверх" data-alt="Up the steps"></button>
+          <button type="button" data-photo="49" style="--aspect:1.2511" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="588" height="470" src="media/roll/148-s.webp" alt="Птица на проводе" data-alt="A bird on a wire"></button>
+          <button type="button" data-photo="50" style="--aspect:0.8681" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="408" height="470" src="media/roll/116-s.webp" alt="Старые стены" data-alt="Old walls"></button>
+          <button type="button" data-photo="51" style="--aspect:0.6660" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="313" height="470" src="media/roll/169-s.webp" alt="Угол башни" data-alt="The corner of a tower"></button>
+          <button type="button" data-photo="52" style="--aspect:0.8000" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="376" height="470" src="media/roll/138-s.webp" alt="В ожидании танца" data-alt="Waiting for the dance"></button>
+          <button type="button" data-photo="53" style="--aspect:0.8340" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="392" height="470" src="media/roll/79-s.webp" alt="У сетки" data-alt="Behind the mesh"></button>
+          <button type="button" data-photo="54" style="--aspect:0.8000" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="376" height="470" src="media/roll/75-s.webp" alt="В глубине парка" data-alt="Deep in the park"></button>
+          <button type="button" data-photo="55" style="--aspect:1.7799" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="760" height="427" src="media/roll/69-s.webp" alt="На поляне" data-alt="In a clearing"></button>
+          <button type="button" data-photo="56" style="--aspect:0.8085" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="380" height="470" src="media/roll/146-s.webp" alt="Жест на фоне неба" data-alt="A gesture against the sky"></button>
+          <button type="button" data-photo="57" style="--aspect:0.7979" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="375" height="470" src="media/roll/63-s.webp" alt="На дорожке" data-alt="On the path"></button>
+      </div></div></div>
+      <div class="track" data-belt="1"><div class="rail"><div class="frames">
+          <button type="button" data-photo="58" style="--aspect:1.7761" tabindex="0" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="920" height="518" src="media/roll/17-s.webp" alt="Витрина с открытками" data-alt="The postcard stand"></button>
+          <button type="button" data-photo="59" style="--aspect:0.8008" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="426" height="532" src="media/roll/18-s.webp" alt="Велосипедист на солнце" data-alt="Cyclist in the sun"></button>
+          <button type="button" data-photo="60" style="--aspect:0.7989" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="425" height="532" src="media/roll/19-s.webp" alt="Кот во дворе" data-alt="Courtyard cat"></button>
+          <button type="button" data-photo="61" style="--aspect:0.8008" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="426" height="532" src="media/roll/20-s.webp" alt="Иллюминатор" data-alt="Window seat"></button>
+          <button type="button" data-photo="62" style="--aspect:0.6600" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="348" height="532" src="media/roll/11-s.webp" alt="Шлем с восьмёркой" data-alt="The number eight helmet"></button>
+          <button type="button" data-photo="63" style="--aspect:0.8665" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="461" height="532" src="media/roll/12-s.webp" alt="Бельё над переулком" data-alt="Laundry above the lane"></button>
+          <button type="button" data-photo="64" style="--aspect:1.7761" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="920" height="518" src="media/roll/13-s.webp" alt="Город в тени деревьев" data-alt="A city under the trees"></button>
+          <button type="button" data-photo="65" style="--aspect:1.7431" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="760" height="436" src="media/roll/89-s.webp" alt="Городская магистраль" data-alt="City highway"></button>
+          <button type="button" data-photo="66" style="--aspect:0.8000" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="376" height="470" src="media/roll/36-s.webp" alt="Перед золотой статуей" data-alt="In front of a golden statue"></button>
+          <button type="button" data-photo="67" style="--aspect:0.7149" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="336" height="470" src="media/roll/95-s.webp" alt="Старая витрина" data-alt="An old shopfront"></button>
+          <button type="button" data-photo="68" style="--aspect:0.6600" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="307" height="470" src="media/roll/100-s.webp" alt="Знак на дереве" data-alt="A sign on a tree"></button>
+          <button type="button" data-photo="69" style="--aspect:1.2489" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="587" height="470" src="media/roll/106-s.webp" alt="За красными стенами" data-alt="Behind red walls"></button>
+          <button type="button" data-photo="70" style="--aspect:0.8000" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="376" height="470" src="media/roll/162-s.webp" alt="Свет из лавки" data-alt="Light from a shop"></button>
+          <button type="button" data-photo="71" style="--aspect:0.7404" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="348" height="470" src="media/roll/59-s.webp" alt="Статуя на фоне неба" data-alt="A statue against the sky"></button>
+          <button type="button" data-photo="72" style="--aspect:1.7471" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="760" height="435" src="media/roll/143-s.webp" alt="Поднятые руки" data-alt="Arms raised"></button>
+          <button type="button" data-photo="73" style="--aspect:0.8000" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="376" height="470" src="media/roll/65-s.webp" alt="Силуэт в зелени" data-alt="A silhouette in the trees"></button>
+          <button type="button" data-photo="74" style="--aspect:1.6927" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="760" height="449" src="media/roll/71-s.webp" alt="Носорог в траве" data-alt="Rhino in the grass"></button>
+          <button type="button" data-photo="75" style="--aspect:0.8000" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="376" height="470" src="media/roll/129-s.webp" alt="Окна с красными знаками" data-alt="Red signs at the windows"></button>
+          <button type="button" data-photo="76" style="--aspect:1.5000" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="705" height="470" src="media/roll/158-s.webp" alt="Автобус под деревьями" data-alt="A bus under the trees"></button>
+          <button type="button" data-photo="77" style="--aspect:1.2532" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="589" height="470" src="media/roll/82-s.webp" alt="Свет за поворотом" data-alt="Light around the corner"></button>
+          <button type="button" data-photo="78" style="--aspect:0.9021" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="424" height="470" src="media/roll/88-s.webp" alt="Фонарь и тени" data-alt="Lantern and shadows"></button>
+          <button type="button" data-photo="79" style="--aspect:1.3447" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="632" height="470" src="media/roll/35-s.webp" alt="Вид с набережной" data-alt="Looking out from the waterfront"></button>
+          <button type="button" data-photo="80" style="--aspect:1.1766" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="553" height="470" src="media/roll/94-s.webp" alt="В ожидании" data-alt="Waiting"></button>
+          <button type="button" data-photo="81" style="--aspect:1.2511" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="588" height="470" src="media/roll/151-s.webp" alt="У воды на закате" data-alt="At the water at sunset"></button>
+          <button type="button" data-photo="82" style="--aspect:1.5000" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="705" height="470" src="media/roll/47-s.webp" alt="За спинкой скамьи" data-alt="Beyond the bench"></button>
+          <button type="button" data-photo="83" style="--aspect:0.7383" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="347" height="470" src="media/roll/52-s.webp" alt="Скутер у моря" data-alt="A scooter by the sea"></button>
+          <button type="button" data-photo="84" style="--aspect:1.7799" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="760" height="427" src="media/roll/111-s.webp" alt="В движении" data-alt="In motion"></button>
+          <button type="button" data-photo="85" style="--aspect:0.7149" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="336" height="470" src="media/roll/168-s.webp" alt="Двое под фонарями" data-alt="Two people under the lanterns"></button>
+          <button type="button" data-photo="86" style="--aspect:0.7511" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="353" height="470" src="media/roll/91-s.webp" alt="Красный автобус" data-alt="Red double-decker"></button>
+          <button type="button" data-photo="87" style="--aspect:0.7404" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="348" height="470" src="media/roll/96-s.webp" alt="Зелёная вывеска" data-alt="Green shop sign"></button>
+          <button type="button" data-photo="88" style="--aspect:0.8000" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="376" height="470" src="media/roll/77-s.webp" alt="Тропа сквозь зелень" data-alt="Path through the trees"></button>
+          <button type="button" data-photo="89" style="--aspect:0.6660" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="313" height="470" src="media/roll/133-s.webp" alt="За кулисами" data-alt="Backstage"></button>
+          <button type="button" data-photo="90" style="--aspect:0.8000" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="376" height="470" src="media/roll/55-s.webp" alt="Изгибы крыши" data-alt="Lines of the roof"></button>
+          <button type="button" data-photo="91" style="--aspect:1.5000" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="705" height="470" src="media/roll/114-s.webp" alt="На гоночной трассе" data-alt="At the racetrack"></button>
+          <button type="button" data-photo="92" style="--aspect:1.0000" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="470" height="470" src="media/roll/171-s.webp" alt="Облако над крышами" data-alt="A cloud above the rooftops"></button>
+          <button type="button" data-photo="93" style="--aspect:0.7149" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="336" height="470" src="media/roll/93-s.webp" alt="Среди вывесок" data-alt="Among the shop signs"></button>
+          <button type="button" data-photo="94" style="--aspect:1.2277" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="577" height="470" src="media/roll/150-s.webp" alt="Сумерки над морем" data-alt="Dusk by the sea"></button>
+          <button type="button" data-photo="95" style="--aspect:0.8000" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="376" height="470" src="media/roll/73-s.webp" alt="Под потолком" data-alt="Overhead"></button>
+          <button type="button" data-photo="96" style="--aspect:0.7106" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="334" height="470" src="media/roll/104-s.webp" alt="Солнечный переулок" data-alt="A sunlit lane"></button>
+          <button type="button" data-photo="97" style="--aspect:0.8000" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="376" height="470" src="media/roll/136-s.webp" alt="Красное и белое" data-alt="Red and white"></button>
+          <button type="button" data-photo="98" style="--aspect:1.7757" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="760" height="428" src="media/roll/141-s.webp" alt="На фоне неба" data-alt="Against the sky"></button>
+          <button type="button" data-photo="99" style="--aspect:1.7757" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="760" height="428" src="media/roll/174-s.webp" alt="Факелы на камнях" data-alt="Torches on the rocks"></button>
+          <button type="button" data-photo="100" style="--aspect:1.6814" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="760" height="452" src="media/roll/121-s.webp" alt="Лодка на озере" data-alt="A boat on the lake"></button>
+          <button type="button" data-photo="101" style="--aspect:1.7799" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="760" height="427" src="media/roll/152-s.webp" alt="Дорога по набережной" data-alt="Waterfront road"></button>
+          <button type="button" data-photo="102" style="--aspect:0.8000" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="376" height="470" src="media/roll/76-s.webp" alt="Мост в тени" data-alt="A bridge in the shade"></button>
+          <button type="button" data-photo="103" style="--aspect:0.8745" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="411" height="470" src="media/roll/132-s.webp" alt="Последний свет на облаках" data-alt="Last light on the clouds"></button>
+          <button type="button" data-photo="104" style="--aspect:0.9064" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="426" height="470" src="media/roll/54-s.webp" alt="Белое на голубом" data-alt="White against blue"></button>
+          <button type="button" data-photo="105" style="--aspect:1.7757" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="760" height="428" src="media/roll/113-s.webp" alt="Прогулка у стены" data-alt="A walk along the wall"></button>
+          <button type="button" data-photo="106" style="--aspect:1.9500" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="760" height="325" src="media/roll/170-s.webp" alt="На другой стороне улицы" data-alt="Across the street"></button>
+          <button type="button" data-photo="107" style="--aspect:1.7799" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="760" height="427" src="media/roll/117-s.webp" alt="Балконы и окна" data-alt="Windows and balconies"></button>
+          <button type="button" data-photo="108" style="--aspect:1.5000" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="705" height="470" src="media/roll/149-s.webp" alt="У входа в магазин" data-alt="By the shop entrance"></button>
+          <button type="button" data-photo="109" style="--aspect:0.8000" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="376" height="470" src="media/roll/72-s.webp" alt="Лучи под крышей" data-alt="Beams of light under a roof"></button>
+          <button type="button" data-photo="110" style="--aspect:0.7489" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="352" height="470" src="media/roll/103-s.webp" alt="Кот на вывеске" data-alt="A cat on a sign"></button>
+          <button type="button" data-photo="111" style="--aspect:0.6660" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="313" height="470" src="media/roll/135-s.webp" alt="Среди зрителей" data-alt="In the crowd"></button>
+          <button type="button" data-photo="112" style="--aspect:0.8000" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="376" height="470" src="media/roll/57-s.webp" alt="Вечерняя улица" data-alt="Evening street"></button>
+          <button type="button" data-photo="113" style="--aspect:0.7989" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="425" height="532" src="media/roll/16-s.webp" alt="У кромки воды" data-alt="At the water’s edge"></button>
+          <button type="button" data-photo="114" style="--aspect:1.4248" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="758" height="532" src="media/roll/15-s.webp" alt="Поворот в танце" data-alt="A turn in the dance"></button>
+          <button type="button" data-photo="115" style="--aspect:0.7989" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="425" height="532" src="media/roll/14-s.webp" alt="Выше перил" data-alt="Above the railing"></button>
+      </div></div></div>
+      <div class="track" data-belt="2"><div class="rail"><div class="frames">
+          <button type="button" data-photo="116" style="--aspect:0.9586" tabindex="0" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="510" height="532" src="media/roll/21-s.webp" alt="Павлин в лучах света" data-alt="A peacock in a shaft of light"></button>
+          <button type="button" data-photo="117" style="--aspect:1.4624" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="778" height="532" src="media/roll/22-s.webp" alt="Поворот у залива" data-alt="The bend by the bay"></button>
+          <button type="button" data-photo="118" style="--aspect:0.8008" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="426" height="532" src="media/roll/23-s.webp" alt="На солнечную сторону" data-alt="Into the sunlight"></button>
+          <button type="button" data-photo="119" style="--aspect:1.7795" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="920" height="517" src="media/roll/24-s.webp" alt="Начало танца" data-alt="The dance begins"></button>
+          <button type="button" data-photo="120" style="--aspect:0.7613" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="405" height="532" src="media/roll/25-s.webp" alt="Свет в конце прохода" data-alt="Light at the end of the passage"></button>
+          <button type="button" data-photo="121" style="--aspect:0.8008" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="426" height="532" src="media/roll/26-s.webp" alt="В тени обменника" data-alt="In the shade by the exchange"></button>
+          <button type="button" data-photo="122" style="--aspect:1.7795" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="920" height="517" src="media/roll/27-s.webp" alt="На переходе" data-alt="At the crossing"></button>
+          <button type="button" data-photo="123" style="--aspect:0.7989" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="425" height="532" src="media/roll/28-s.webp" alt="Зебра за оградой" data-alt="Zebra behind the rail"></button>
+          <button type="button" data-photo="124" style="--aspect:0.9342" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="497" height="532" src="media/roll/29-s.webp" alt="Две статуи в саду" data-alt="Two statues in the garden"></button>
+          <button type="button" data-photo="125" style="--aspect:1.0451" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="556" height="532" src="media/roll/30-s.webp" alt="После заката" data-alt="After sunset"></button>
+          <button type="button" data-photo="126" style="--aspect:0.8000" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="376" height="470" src="media/roll/83-s.webp" alt="Два колеса" data-alt="Two wheels"></button>
+          <button type="button" data-photo="127" style="--aspect:1.7352" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="760" height="438" src="media/roll/159-s.webp" alt="Уличная лавка" data-alt="A street stall"></button>
+          <button type="button" data-photo="128" style="--aspect:0.8000" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="376" height="470" src="media/roll/130-s.webp" alt="Сад у дома" data-alt="Garden by the house"></button>
+          <button type="button" data-photo="129" style="--aspect:0.8000" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="376" height="470" src="media/roll/97-s.webp" alt="Тень во дворе" data-alt="Shade in the courtyard"></button>
+          <button type="button" data-photo="130" style="--aspect:1.7799" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="760" height="427" src="media/roll/39-s.webp" alt="Вниз по улице" data-alt="Down the street"></button>
+          <button type="button" data-photo="131" style="--aspect:1.9500" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="760" height="327" src="media/roll/144-s.webp" alt="Вместе в танце" data-alt="Dancing together"></button>
+          <button type="button" data-photo="132" style="--aspect:1.7757" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="760" height="428" src="media/roll/60-s.webp" alt="Огонь в темноте" data-alt="Fire in the dark"></button>
+          <button type="button" data-photo="133" style="--aspect:1.6170" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="760" height="470" src="media/roll/139-s.webp" alt="В кругу танца" data-alt="In the dance circle"></button>
+          <button type="button" data-photo="134" style="--aspect:0.8000" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="376" height="470" src="media/roll/80-s.webp" alt="Фигурная стрижка деревьев" data-alt="Sculpted trees"></button>
+          <button type="button" data-photo="135" style="--aspect:0.8000" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="376" height="470" src="media/roll/156-s.webp" alt="Портрет в саду" data-alt="Garden portrait"></button>
+          <button type="button" data-photo="136" style="--aspect:1.5681" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="737" height="470" src="media/roll/101-s.webp" alt="Машина за стеклом" data-alt="A car behind glass"></button>
+          <button type="button" data-photo="137" style="--aspect:1.2511" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="588" height="470" src="media/roll/42-s.webp" alt="Между пальмами" data-alt="Between the palms"></button>
+          <button type="button" data-photo="138" style="--aspect:0.8000" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="376" height="470" src="media/roll/147-s.webp" alt="Уличная сцена" data-alt="Street scene"></button>
+          <button type="button" data-photo="139" style="--aspect:0.8000" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="376" height="470" src="media/roll/64-s.webp" alt="На перилах" data-alt="On the railing"></button>
+          <button type="button" data-photo="140" style="--aspect:1.7799" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="760" height="427" src="media/roll/167-s.webp" alt="Жираф под деревом" data-alt="Giraffe under a tree"></button>
+          <button type="button" data-photo="141" style="--aspect:1.7757" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="760" height="428" src="media/roll/160-s.webp" alt="Переулок и велосипеды" data-alt="Bikes in a lane"></button>
+          <button type="button" data-photo="142" style="--aspect:1.1426" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="537" height="470" src="media/roll/131-s.webp" alt="Красная галерея" data-alt="A red gallery"></button>
+          <button type="button" data-photo="143" style="--aspect:0.6660" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="313" height="470" src="media/roll/98-s.webp" alt="Уличная торговля" data-alt="Street vendors"></button>
+          <button type="button" data-photo="144" style="--aspect:1.7799" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="760" height="427" src="media/roll/40-s.webp" alt="Скутер у дороги" data-alt="A scooter by the road"></button>
+          <button type="button" data-photo="145" style="--aspect:0.8000" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="376" height="470" src="media/roll/118-s.webp" alt="Шаг вверх" data-alt="A step up"></button>
+          <button type="button" data-photo="146" style="--aspect:1.3362" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="628" height="470" src="media/roll/61-s.webp" alt="Среди листвы" data-alt="Among the leaves"></button>
+          <button type="button" data-photo="147" style="--aspect:1.6170" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="760" height="470" src="media/roll/140-s.webp" alt="Танец на сцене" data-alt="Onstage"></button>
+          <button type="button" data-photo="148" style="--aspect:0.7957" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="374" height="470" src="media/roll/81-s.webp" alt="Тёмный проход" data-alt="A dark passage"></button>
+          <button type="button" data-photo="149" style="--aspect:1.5000" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="705" height="470" src="media/roll/157-s.webp" alt="Синие сумерки" data-alt="Blue hour"></button>
+          <button type="button" data-photo="150" style="--aspect:0.8000" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="376" height="470" src="media/roll/128-s.webp" alt="Тихая улица" data-alt="A quiet street"></button>
+          <button type="button" data-photo="151" style="--aspect:1.6239" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="760" height="468" src="media/roll/122-s.webp" alt="Отражение в озере" data-alt="Reflections on the lake"></button>
+          <button type="button" data-photo="152" style="--aspect:0.8000" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="376" height="470" src="media/roll/142-s.webp" alt="На сцене" data-alt="On stage"></button>
+          <button type="button" data-photo="153" style="--aspect:0.6600" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="264" height="470" src="media/roll/58-s.webp" alt="У ночной витрины" data-alt="A shop window at night"></button>
+          <button type="button" data-photo="154" style="--aspect:0.8000" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="376" height="470" src="media/roll/137-s.webp" alt="У ступенек" data-alt="By the steps"></button>
+          <button type="button" data-photo="155" style="--aspect:0.6702" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="315" height="470" src="media/roll/105-s.webp" alt="Вывеска над скутерами" data-alt="Above the scooters"></button>
+          <button type="button" data-photo="156" style="--aspect:1.5000" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="705" height="470" src="media/roll/74-s.webp" alt="В мастерской" data-alt="At the workshop"></button>
+          <button type="button" data-photo="157" style="--aspect:0.8000" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="376" height="470" src="media/roll/41-s.webp" alt="Над облаками" data-alt="Above the clouds"></button>
+          <button type="button" data-photo="158" style="--aspect:1.7799" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="760" height="427" src="media/roll/119-s.webp" alt="Припаркованный автомобиль" data-alt="A parked car"></button>
+          <button type="button" data-photo="159" style="--aspect:1.4915" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="701" height="470" src="media/roll/172-s.webp" alt="Солнце на перекрёстке" data-alt="Sunlit crossroads"></button>
+          <button type="button" data-photo="160" style="--aspect:1.7757" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="760" height="428" src="media/roll/165-s.webp" alt="На скутере вдоль аллеи" data-alt="Riding past the trees"></button>
+          <button type="button" data-photo="161" style="--aspect:0.8000" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="376" height="470" src="media/roll/109-s.webp" alt="Крыши среди деревьев" data-alt="Roofs among the trees"></button>
+          <button type="button" data-photo="162" style="--aspect:0.8000" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="376" height="470" src="media/roll/50-s.webp" alt="Золотая статуя" data-alt="Golden statue"></button>
+          <button type="button" data-photo="163" style="--aspect:0.6600" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="285" height="470" src="media/roll/153-s.webp" alt="Статуя в саду" data-alt="Statue in the garden"></button>
+          <button type="button" data-photo="164" style="--aspect:1.0128" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="476" height="470" src="media/roll/123-s.webp" alt="Улицы старого города" data-alt="Streets of the old town"></button>
+          <button type="button" data-photo="165" style="--aspect:1.7799" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="760" height="427" src="media/roll/92-s.webp" alt="На пешеходной улице" data-alt="On a pedestrian street"></button>
+          <button type="button" data-photo="166" style="--aspect:0.8000" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="376" height="470" src="media/roll/32-s.webp" alt="В тени пальм" data-alt="In the shade of palm trees"></button>
+          <button type="button" data-photo="167" style="--aspect:1.7757" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="760" height="428" src="media/roll/112-s.webp" alt="Под зонтами" data-alt="Under umbrellas"></button>
+          <button type="button" data-photo="168" style="--aspect:1.3106" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="616" height="470" src="media/roll/53-s.webp" alt="Белый храм" data-alt="White temple"></button>
+          <button type="button" data-photo="169" style="--aspect:0.8000" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="376" height="470" src="media/roll/155-s.webp" alt="Дерево и огни" data-alt="A tree and lights"></button>
+          <button type="button" data-photo="170" style="--aspect:1.5766" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="741" height="470" src="media/roll/126-s.webp" alt="Под ивой" data-alt="Under a willow"></button>
+          <button type="button" data-photo="171" style="--aspect:1.3596" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="639" height="470" src="media/roll/120-s.webp" alt="Ограда у дороги" data-alt="Roadside fence"></button>
+          <button type="button" data-photo="172" style="--aspect:0.8000" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="376" height="470" src="media/roll/173-s.webp" alt="Синий скутер у зонта" data-alt="Blue scooter by a parasol"></button>
+          <button type="button" data-photo="173" style="--aspect:0.8000" tabindex="-1" aria-haspopup="dialog"><img loading="lazy" decoding="async" draggable="false" width="376" height="470" src="media/roll/115-s.webp" alt="Вечерний киоск" data-alt="Evening kiosk"></button>
+      </div></div></div>
+    </div>
+  </section>
+  <section id="design" aria-labelledby="design-title" class="scene">
+    <div class="composition">
+      <div class="design-type">
+        <span class="mark"><i></i><span data-en="Graphic design · 2020–2026">Графический дизайн · 2020–2026</span></span>
+        <h2 id="design-title"><span data-en="From still">Из кадра</span><br><em id="design-end" data-en="to poster">в афишу</em></h2>
+        <div class="design-data">
+          <div><b data-en="6,000+">6&#8239;000+</b><span data-en="YouTube thumbnails">превью для YouTube</span></div>
+          <div><b>200+</b><span data-en="clients">клиентов</span></div>
+        </div>
+        <p class="design-intro" data-en="I’ve worked with creators in Russia and abroad. Many of them found me through referrals.">Работал с авторами из России и других стран. Многие приходили по рекомендации.</p>
+      </div>
+      <div class="proof">
+        <p class="print-title"><span data-en="Film poster">Афиша фильма</span> <em data-en="Zakat">«Закат»</em></p>
+        <div class="compare film-print">
+          <img class="before" loading="lazy" src="media/still4.webp" width="979" height="549" alt="Кадр из фильма «Закат»" data-alt="Still from Zakat">
+          <img class="after" loading="lazy" src="media/poster.webp" width="1920" height="1080" alt="Афиша «Заката»" data-alt="Zakat poster">
+          <div class="handle" aria-hidden="true"><i></i></div>
+          <input type="range" min="0" max="100" value="71" aria-label="Сравнить с кадром фильма" data-label="Reveal the film poster">
+        </div>
+        <div class="poles">
+          <button type="button" data-set="100" data-en="Poster">Афиша</button>
+          <span data-en="Drag the line">Двигай линию</span>
+          <button type="button" data-set="0" data-en="Film still">Кадр</button>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="cv" class="scene" aria-labelledby="cv-title">
+    <div class="bio">
+      <figure class="signature">
+        <div class="medallion"><img src="media/portrait.webp" width="1057" height="844" alt="Магомед Гасулбегов в чёрной кепке" data-alt="Magomed Gasulbegov wearing a black cap" loading="lazy"></div>
+        <svg aria-hidden="true" viewBox="0 0 500 500" fill="none">
+         <path pathLength="1" d="M348 38C237 -24 69 38 24 179C-34 343 110 486 252 489C404 492 516 338 483 197C454 68 337 6 232 19C91 37 2 154 18 280C28 372 122 484 245 475C403 475 498 348 476 216C466 133 403 62 339 46"/>
+        </svg>
+        <figcaption>gasul.</figcaption>
+      </figure>
+      <div class="bio-type">
+        <span class="mark"><i></i><span data-en="About me">Обо мне</span></span>
+        <h2 id="cv-title"><span data-en="Magomed">Магомед</span> <em data-en="Gasulbegov">Гасулбегов</em></h2>
+        <p data-en="I’m from Khasavyurt, Dagestan. I started with photo compositing and YouTube thumbnails. Eventually I got restless behind a desk. I wanted to meet people and film their stories.">Я из Хасавюрта, Дагестан. Начинал с фотобаша и превью для YouTube. Потом мне стало тесно за компьютером. Захотелось знакомиться с людьми и снимать их истории.</p>
+        <p data-en="When I see a beautiful sunset, my first thought is who I’d like to show it to. That’s why I carry a camera.">Когда вижу красивый закат, первым делом думаю, кому бы его показать. Вот зачем мне камера.</p>
+        <div class="bio-details">
+         <span data-en="Khasavyurt, Russia">Хасавюрт, Россия</span>
+         <span data-en="Open to relocation">Готов к переезду</span>
+         <span data-en="English B1">Английский B1</span>
+        </div>
+        <div class="bio-links"><a id="download" href="Magomed-Gasulbegov-RU.pdf" download class="under" data-en="Download CV · PDF">Скачать резюме · PDF</a><a href="#contact" class="under" data-en="Contact me">Связаться</a></div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer id="contact" class="scene" aria-labelledby="end">
+  <div class="darkroom" aria-hidden="true"><div class="spill"></div><div class="glow"></div><div class="scratch"></div></div>
+  <div class="credits">
+    <h2 id="end"><span data-en="Let’s stay">Будем</span> <em data-en="in touch.">на связи.</em></h2>
+    <div class="mail">
+      <a href="mailto:shaodsgn@gmail.com">shaodsgn@gmail.com</a>
+      <button id="copy" aria-label="Скопировать почту" data-label="Copy email address"><svg viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="1"/><path d="M15 5V3H3v12h2"/></svg></button>
+      <span class="copied" role="status"></span>
+    </div>
+    <div class="socials">
+      <a href="https://www.youtube.com/@gasulm/videos" target="_blank" rel="noopener noreferrer">YouTube <i>@gasulm</i></a>
+      <a href="https://www.instagram.com/gasul.m/" target="_blank" rel="noopener noreferrer">Instagram <i>@gasul.m</i></a>
+      <a href="https://t.me/esheodinday" target="_blank" rel="noopener noreferrer">Telegram <i data-en="One More Day">Ещё один день</i></a>
+    </div>
+  </div>
+  <div class="outro">
+    <a href="#top" class="brand">gasul<span>.</span></a>
+    <span>© Magomed Gasulbegov</span><a href="#top" data-en="Back to top">В начало</a>
+  </div>
+</footer>
+<div id="grain" aria-hidden="true"></div>
+<dialog id="viewer" aria-label="Просмотр фотографий" data-label="Photo viewer">
+  <div class="viewer-in">
+    <div class="viewer-top"><span id="photo-caption" aria-live="polite"></span><button id="close" autofocus data-en="Close">Закрыть</button></div>
+    <div class="full"><img id="viewimg" alt=""></div>
+    <div class="viewer-controls">
+      <button id="prev" data-en="Previous">Назад</button>
+      <span aria-live="polite" id="num"></span>
+      <button id="next" data-en="Next">Дальше</button>
+    </div>
+  </div>
+</dialog>
+</body>
+</html>
